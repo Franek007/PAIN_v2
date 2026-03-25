@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabliczka Mnożenia</title>
+    <style>
+        table {
+            margin-top: 10px;
+            border-collapse: collapse;
+        }
+
+        td,
+        th {
+            padding: 10px;
+            border: 1px solid black;
+            text-align: center;
+        }
+
+        th {
+            background-color: hsl(5, 5%, 85%);
+        }
+
+        #xd_btn {
+            background-color: #ac7f7f;
+        }
+
+        button {
+            margin: 10px 0;
+        }
+
+        .good {
+            display: none;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            font-size: 2rem;
+            margin-top: 20px;
+        }
+
+        .good span {
+            color: #ff6347;
+            font-style: italic;
+            font-size: 4rem;
+        }
+
+        .show {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <label>Max Kolumn X: <input type="number" id="maxX" value="10"></label><br>
+        <label>Max Wierszy Y: <input type="number" id="maxY" value="10"></label><br>
+        <label>Zacznij od X: <input type="number" id="minX"></label><br>
+        <label>Zacznij od Y: <input type="number" id="minY"></label><br>
+        <button id="generateBtn">Generuj</button>
+        <div>
+            <button id="xd_btn" onclick="pokaz()">Losowa funkcja</button>
+            <label>Generuje losowa funkcje używać na własną odpowiedzialność</label>
+        </div>
+        <h1 class="good">Gratulacje jesteś <span>Goood girl</span></h1>
+    </div>
+
+    <script>
+        const pokaz = () => {
+            good = document.querySelector('.good')
+            good.classList.toggle('show')
+        }
+    </script>
+
+    <div id="result"></div>
+    <script src="tabliczka.js"></script>
+</body>
